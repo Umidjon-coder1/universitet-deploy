@@ -11,7 +11,7 @@ export function kunBoyicha(royxat, kun) {
   return royxat.filter((d) => d.kun === kun);
 }
 
-// Haftalik soat: har bir juftlik 80 daqiqa
+// Haftalik soat: har bir juftlik 90 daqiqa
 export function haftalikSoat(royxat) {
-  return (royxat.length * 80) / 60;
+  return (royxat.length * 90) / 60;
 }
